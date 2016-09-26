@@ -1,0 +1,1 @@
+We can probably use this model to generate raw audio, instead of handwriting sequences. 
