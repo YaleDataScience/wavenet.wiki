@@ -28,6 +28,12 @@ An instance of **Network** class accepts the following inputs:
 
 If you feed an image to this function, it will return "output", which is ----/
 
+## def test(self, images, with_update=False)
+
+will output loss of the network with respect to the input images. 
+If with_update=True, then the parameters of the network will be updated. 
+If False, it won't. So in the training phase, you want to use "True" and in the testing phase, you want to use "False".
+
 ## def generate(self)
 
 This function consists of two for loops. Say we want to generate 100 x 200 pixel images. 
